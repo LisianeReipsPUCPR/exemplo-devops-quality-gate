@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-06-12T09:25:12.099861",
+    "percentual_trafego": 10,
+    "error_rate_pct": 1.65,
+    "latency_p99_ms": 274.3,
+    "requests_sample": 4586,
+    "fase_aprovada": true
+  },
+  {
+    "timestamp": "2026-06-12T09:25:13.100893",
+    "percentual_trafego": 50,
+    "error_rate_pct": 2.09,
+    "latency_p99_ms": 294.5,
+    "requests_sample": 15656,
+    "fase_aprovada": true
+  },
+  {
+    "timestamp": "2026-06-12T09:25:14.102675",
+    "percentual_trafego": 100,
+    "error_rate_pct": 2.06,
+    "latency_p99_ms": 281.5,
+    "requests_sample": 16136,
+    "fase_aprovada": true
+  }
+]

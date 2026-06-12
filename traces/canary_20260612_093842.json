@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-06-12T09:38:43.470317",
+    "percentual_trafego": 10,
+    "error_rate_pct": 0.53,
+    "latency_p99_ms": 710.3,
+    "requests_sample": 4832,
+    "fase_aprovada": true
+  },
+  {
+    "timestamp": "2026-06-12T09:38:44.483441",
+    "percentual_trafego": 50,
+    "error_rate_pct": 7.03,
+    "latency_p99_ms": 700.5,
+    "requests_sample": 16800,
+    "fase_aprovada": false
+  }
+]

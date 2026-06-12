@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-06-12T09:56:34.150313",
+    "cpu_pct": 95,
+    "memory_pct": 91,
+    "latency_ms": 3500,
+    "error_rate_pct": 18,
+    "percentual_trafego": 10,
+    "fase_aprovada": false
+  }
+]
